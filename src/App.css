@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.App{
+    padding: 40px;
+    font-family: Arial;
+    text-align: center;
+}
+
+.bigblue {
+
+    padding: 40px;
+    font-family: Arial;
+    text-align: center;
+  }
+  .error{
+    width: 100%;
+    margin-top: .25rem;
+    font-size: .875em;
+    color: #dc3545;
+  }
